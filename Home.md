@@ -1,7 +1,7 @@
 # BrowserConfigEditor Wiki
 
 
-<p align="center">
+<p align="left">
   <img src="screenshots/BEC-iOS-Default-1024x1024@1x.png" alt="BrowserConfigEditor Icon" width="256" height="256">
 </p>
 
