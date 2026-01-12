@@ -1,5 +1,10 @@
 # BrowserConfigEditor Wiki
 
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gilburns/BrowserConfigEditor/refs/heads/main/BrowserConfigEditor/Assets.xcassets/AppIcon.appiconset/BEC-iOS-Default-1024x1024%401x.png" alt="BrowserConfigEditor Icon" width="256" height="256">
+</p>
+
 Welcome to the BrowserConfigEditor documentation! This guide will help you create and manage browser policy configurations for macOS deployments.
 
 ## What is BrowserConfigEditor?
@@ -7,7 +12,6 @@ Welcome to the BrowserConfigEditor documentation! This guide will help you creat
 BrowserConfigEditor is a macOS application that simplifies the creation and editing of browser policy configurations (MDM/management plists) for enterprise browser deployments. Instead of manually editing property list files, you can use a graphical interface to configure browser policies and export them in various formats for deployment.
 
 ![BrowserConfigEditor Main Window](screenshots/main-window.png)
-*Screenshot placeholder: Main application window*
 
 ## Key Features
 
