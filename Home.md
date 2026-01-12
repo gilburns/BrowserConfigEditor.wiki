@@ -2,8 +2,9 @@
 
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/gilburns/BrowserConfigEditor/refs/heads/main/BrowserConfigEditor/Assets.xcassets/AppIcon.appiconset/BEC-iOS-Default-1024x1024%401x.png" alt="BrowserConfigEditor Icon" width="256" height="256">
+  <img src="screenshots/BEC-iOS-Default-1024x1024@1x.png" alt="BrowserConfigEditor Icon" width="256" height="256">
 </p>
+
 
 Welcome to the BrowserConfigEditor documentation! This guide will help you create and manage browser policy configurations for macOS deployments.
 
