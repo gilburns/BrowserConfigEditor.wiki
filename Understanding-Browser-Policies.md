@@ -152,7 +152,6 @@ When a browser launches:
 5. MDM-deployed policies in `/Library/Managed Preferences/` take absolute precedence
 
 ![Managed Policy Indicator](screenshots/browser-managed-indicator.png)
-*Screenshot placeholder: Example of managed policy in browser UI*
 
 ## Common Use Cases
 
