@@ -34,7 +34,6 @@ Simple true/false values that enable or disable features.
 ### Editor Interface
 
 ![Boolean Editor](screenshots/boolean-editor-checkbox.png)
-*Screenshot placeholder: Checkbox for boolean policy*
 
 - ☑ **Checked** = `true`
 - ☐ **Unchecked** = `false`
@@ -92,7 +91,6 @@ Whole numbers, often representing options, counts, or numeric settings.
 #### With Predefined Values (Range List)
 
 ![Integer Popup](screenshots/integer-popup-menu.png)
-*Screenshot placeholder: Popup menu showing integer options*
 
 When a policy has a defined set of valid values (range list), BrowserConfigEditor shows a popup menu.
 
@@ -104,18 +102,17 @@ When a policy has a defined set of valid values (range list), BrowserConfigEdito
 #### Without Predefined Values
 
 ![Integer Text Field](screenshots/integer-text-input.png)
-*Screenshot placeholder: Text field for integer input*
 
 For unrestricted integers, enter any whole number.
 
 ### Common Examples
 
-| Policy Name | Type | Purpose |
-|-------------|------|---------|
-| `DefaultCookiesSetting` | Range list | Cookie behavior (1, 2, 4) |
-| `MaxConnectionsPerProxy` | Unrestricted | Max proxy connections |
+| Policy Name                    | Type         | Purpose                        |
+| ------------------------------ | ------------ | ------------------------------ |
+| `DefaultCookiesSetting`        | Range list   | Cookie behavior (1, 2, 4)      |
+| `MaxConnectionsPerProxy`       | Unrestricted | Max proxy connections          |
 | `DefaultSearchProviderVersion` | Unrestricted | Search provider version number |
-| `DiskCacheSize` | Unrestricted | Cache size in bytes |
+| `DiskCacheSize`                | Unrestricted | Cache size in bytes            |
 
 ### File Format
 
@@ -160,19 +157,18 @@ Text values including URLs, file paths, identifiers, or free-form text.
 ### Editor Interface
 
 ![String Editor](screenshots/string-text-field.png)
-*Screenshot placeholder: Text field for string input*
 
 Simple text field for entering string values.
 
 ### Common Examples
 
-| Policy Name | Value Type | Example |
-|-------------|------------|---------|
-| `HomepageLocation` | URL | `https://www.example.com` |
-| `DefaultSearchProviderSearchURL` | URL template | `https://www.google.com/search?q={searchTerms}` |
-| `DownloadDirectory` | File path | `/Users/Shared/Downloads` |
-| `AuthServerAllowlist` | Domain list | `*.example.com,*.internal.local` |
-| `ProxyServer` | Server address | `proxy.example.com:8080` |
+| Policy Name                      | Value Type     | Example                                         |
+| -------------------------------- | -------------- | ----------------------------------------------- |
+| `HomepageLocation`               | URL            | `https://www.example.com`                       |
+| `DefaultSearchProviderSearchURL` | URL template   | `https://www.google.com/search?q={searchTerms}` |
+| `DownloadDirectory`              | File path      | `/Users/Shared/Downloads`                       |
+| `AuthServerAllowlist`            | Domain list    | `*.example.com,*.internal.local`                |
+| `ProxyServer`                    | Server address | `proxy.example.com:8080`                        |
 
 ### File Format
 
@@ -233,13 +229,11 @@ Lists of values (strings, integers, booleans, or objects). Used when a policy ne
 ### Editor Interface
 
 ![Array Editor](screenshots/array-editor-table.png)
-*Screenshot placeholder: Table-based array editor with +/- buttons*
 
 BrowserConfigEditor provides a specialized array editor:
 - **+ button**: Add new item
 - **- button**: Remove selected item
 - **Table**: View and edit items inline
-- **Drag**: Reorder items (if order matters)
 
 ### Array Item Types
 
@@ -362,7 +356,6 @@ Structured data with key-value pairs, also known as objects in JSON. Used for co
 ### Editor Interface
 
 ![Dictionary Editor](screenshots/dictionary-json-editor.png)
-*Screenshot placeholder: JSON editor with structure hint*
 
 BrowserConfigEditor provides:
 - **Structure hint**: Label indicating expected format
