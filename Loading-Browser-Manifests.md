@@ -13,7 +13,6 @@ A browser manifest is a file included with each browser that defines all availab
 In the toolbar at the top of the window, click the **"Select Browser..."** button.
 
 ![Toolbar with Select Browser Button](screenshots/toolbar-select-browser.png)
-*Screenshot placeholder: Toolbar with Select Browser button highlighted*
 
 ### Step 2: Choose a Browser
 
@@ -23,7 +22,6 @@ A dialog appears showing all compatible browsers installed on your Mac. Each bro
 - Bundle identifier (domain)
 
 ![Browser Selection Dialog](screenshots/browser-selection-list.png)
-*Screenshot placeholder: Browser selection dialog*
 
 Compatible browsers include:
 - Google Chrome
@@ -46,12 +44,12 @@ BrowserConfigEditor will:
 4. Display all available policies in the Available Policies table (left panel)
 
 ![Loaded Browser](screenshots/browser-loaded-policies.png)
-*Screenshot placeholder: Main window after browser loaded with policies visible*
 
 The toolbar updates to show:
 - Browser icon
 - Browser name and domain
 - Total number of available policies
+- Clicking the icon will reveal the selected browser in the Finder
 
 ## Manifest Discovery Process
 
@@ -151,10 +149,9 @@ You can switch between different browsers at any time:
 **Note**: If you have unsaved configured policies, BrowserConfigEditor will warn you:
 
 ![Switch Browser Warning](screenshots/switch-browser-warning.png)
-*Screenshot placeholder: Warning dialog when switching browsers with unsaved policies*
 
 You can choose to:
-- **Replace**: Discard current configuration and load new browser
+- **Clear**: Discard current configuration and load new browser
 - **Keep**: Cancel and keep current configuration
 - **Cancel**: Return without switching
 
