@@ -18,14 +18,11 @@ BrowserConfigEditor supports four export formats to accommodate different deploy
 3. Choose format from the **Format** dropdown
 
 ![Export Dialog](screenshots/export-dialog-format-selector.png)
-*Screenshot placeholder: Save panel with format dropdown*
 
 4. Choose save location and filename
 5. Click **"Save"**
 
 ![Export Success](screenshots/export-success-message.png)
-*Screenshot placeholder: Export success dialog*
-
 ---
 
 ## Property List (.plist)
@@ -179,7 +176,7 @@ XML file containing only key-value pairs (plist format without headers/wrapper),
 </array>
 ```
 
-**Note**: This format has **no** XML header, DOCTYPE, or `<plist>` wrapper—just the dictionary contents.
+**Note**: This format has **no** XML header, DOCTYPE, or `<plist>` wrapper—just the dictionary contents. (Only keys and associated values)
 
 ### Microsoft Intune Deployment
 
@@ -187,7 +184,7 @@ For complete step-by-step Intune deployment instructions, see **[MDM Deployment 
 
 **Quick summary**:
 1. Export as **Intune XML (.xml)** format
-2. Create **Preference File** configuration profile in Endpoint Manager
+2. Create **Templates -> Preference File** configuration profile in Intune
 3. Upload XML file with preference domain
 4. Assign to device groups and deploy
 
