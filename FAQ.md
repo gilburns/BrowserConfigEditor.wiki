@@ -168,7 +168,7 @@ Use descriptive filenames: `chrome-policies-dev.plist`, `chrome-policies-prod.pl
 ### How do I know if a policy worked?
 
 **In Browser**:
-1. Navigate to `chrome://policy` (Chrome) or `edge://policy` (Edge)
+1. Navigate to `chrome://policy` (Chrome) or `edge://policy` (Edge) or `about:policies` (Firefox)
 2. Check "Status" column (should say "OK")
 3. Verify policy appears in the list with correct value
 4. Managed settings in browser UI show "Managed by your organization"
@@ -217,7 +217,8 @@ Yes, all export formats are text files:
 No, but you must **restart the browser**:
 1. Completely quit the browser (⌘+Q, not just close windows)
 2. Relaunch the browser
-3. Policies take effect immediately
+3. Policies take effect immediately *
+* There are a few Chrome policies that do not take affect until the next launch. Most do not require that.
 
 ### How do I update deployed policies?
 
@@ -428,10 +429,11 @@ See [Contributing](Contributing) for information about:
 
 ### Where is the official browser policy documentation?
 
+- **Brave**: https://support.brave.app/hc/en-us/articles/360039248271-Group-Policy
 - **Chrome**: https://chromeenterprise.google/policies/
 - **Edge**: https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies
 - **Firefox**: https://mozilla.github.io/policy-templates/
-- **Safari**: Apple Profile Manager documentation
+- **Safari**: We all wish that is was documented.
 
 ---
 
