@@ -12,7 +12,6 @@ This guide will walk you through creating your first browser policy configuratio
 Open the BrowserConfigEditor application from your Applications folder or Launchpad.
 
 ![Launch Screen](screenshots/launch-screen.png)
-*Screenshot placeholder: Application launch screen*
 
 ## Step 2: Select a Browser
 
@@ -22,12 +21,10 @@ Open the BrowserConfigEditor application from your Applications folder or Launch
 4. Click **"Select"**
 
 ![Browser Selection Dialog](screenshots/browser-selection.png)
-*Screenshot placeholder: Browser selection dialog showing available browsers*
 
 The application will load the browser's policy manifest and display all available policies in the left panel.
 
 ![Browser Loaded](screenshots/browser-loaded.png)
-*Screenshot placeholder: Main window after browser is loaded*
 
 ## Step 3: Search for a Policy
 
@@ -38,7 +35,6 @@ Use the search field to quickly find policies:
 3. The Available Policies table will filter to show matching policies
 
 ![Search Results](screenshots/search-results.png)
-*Screenshot placeholder: Search field with filtered results*
 
 The policy count label shows how many policies match your search (e.g., "5 of 255").
 
@@ -51,7 +47,6 @@ Let's configure the browser's homepage as an example:
 3. A configuration dialog appears
 
 ![Policy Editor](screenshots/policy-editor.png)
-*Screenshot placeholder: Policy configuration dialog*
 
 4. Enter your value (e.g., `https://www.example.com` for HomepageLocation)
 5. Click **"Save"**
@@ -67,7 +62,6 @@ Repeat Step 4 to add additional policies. Common examples:
 - **PasswordManagerEnabled**: Enable/disable password manager (Boolean)
 
 ![Multiple Configured Policies](screenshots/configured-policies.png)
-*Screenshot placeholder: Right panel with multiple configured policies*
 
 ## Step 6: Export Your Configuration
 
@@ -81,7 +75,6 @@ Now export the configuration for deployment:
    - **Shell Script (.sh)**: For automated script deployment
 
 ![Export Dialog](screenshots/export-dialog.png)
-*Screenshot placeholder: Save panel with format selector*
 
 3. Choose a location and filename
 4. Click **"Save"**
@@ -89,8 +82,6 @@ Now export the configuration for deployment:
 A success message confirms the export.
 
 ![Export Success](screenshots/export-success.png)
-*Screenshot placeholder: Export success dialog*
-
 ## Step 7: Deploy Your Configuration
 
 Depending on your export format:
