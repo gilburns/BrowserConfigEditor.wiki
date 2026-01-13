@@ -45,7 +45,6 @@ For production deployments, see **[MDM Deployment Guide](MDM-Deployment)**.
 6. Click **Save**
 
 ![Export Shell Script](screenshots/export-shell-script.png)
-*Screenshot placeholder: Exporting as shell script*
 
 ### What Gets Created
 
@@ -262,11 +261,12 @@ defaults read /Library/Preferences/com.google.Chrome HomepageLocation
 3. Navigate to policy page:
    - Chrome: `chrome://policy`
    - Edge: `edge://policy`
-4. Verify policies show **Status: OK**
-5. Check values match your configuration
+   - Firefox: `about:policies` 
+1. Verify policies show **Status: OK**
+2. Check values match your configuration
 
 ![Chrome Policy Page](screenshots/chrome-policy-verification.png)
-*Screenshot placeholder: chrome://policy showing deployed policies*
+
 
 ---
 
