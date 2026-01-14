@@ -7,7 +7,6 @@ This guide covers how to add, edit, and remove browser policies using BrowserCon
 BrowserConfigEditor uses a split-panel interface:
 
 ![Two Panel Interface](screenshots/two-panel-interface.png)
-*Screenshot placeholder: Main window showing both panels*
 
 - **Left Panel**: Available Policies - all policies defined in the browser's manifest
 - **Right Panel**: Configured Policies - policies you've added and configured
@@ -23,7 +22,6 @@ With hundreds of available policies, search is essential for finding what you ne
 3. The Available Policies table filters in real-time
 
 ![Search Example](screenshots/search-filtering.png)
-*Screenshot placeholder: Search field with filtered results*
 
 ### What Gets Searched
 
@@ -60,9 +58,9 @@ There are two ways to add a policy to your configuration:
 1. **Single-click** to select a policy in the Available Policies table
 2. Click the **"Add"** button (becomes enabled when a policy is selected)
 3. The configuration dialog opens
+4. Double clicking in the Available Policies panel will also open the Add dialog.
 
 ![Add Button](screenshots/add-button-enabled.png)
-*Screenshot placeholder: Add button in enabled state*
 
 ## Configuring Policy Values
 
@@ -86,7 +84,6 @@ For numeric values, you'll see either a popup menu or text field.
 #### With Predefined Values (Range List)
 
 ![Integer Popup](screenshots/integer-popup.png)
-*Screenshot placeholder: Integer policy with popup menu*
 
 **Example**: `DefaultCookiesSetting`
 - Popup shows: "1 - Allow cookies", "2 - Block cookies", etc.
@@ -94,7 +91,6 @@ For numeric values, you'll see either a popup menu or text field.
 #### Without Predefined Values
 
 ![Integer Text Field](screenshots/integer-text-field.png)
-*Screenshot placeholder: Integer policy with text input*
 
 Enter a numeric value directly. Invalid numbers will be rejected.
 
@@ -103,7 +99,6 @@ Enter a numeric value directly. Invalid numbers will be rejected.
 For text values, you'll see a text field.
 
 ![String Policy Editor](screenshots/string-editor.png)
-*Screenshot placeholder: String policy configuration dialog*
 
 **Example**: `HomepageLocation`
 - Enter a URL like `https://www.example.com`
@@ -113,7 +108,6 @@ For text values, you'll see a text field.
 For list-based policies, BrowserConfigEditor provides a specialized array editor.
 
 ![Array Policy Editor](screenshots/array-editor.png)
-*Screenshot placeholder: Array policy editor with add/remove buttons*
 
 **Features**:
 - **Add items**: Click the **+** button
@@ -138,7 +132,6 @@ Arrays can contain:
 For complex structured data, you'll see a JSON editor with hints.
 
 ![Dictionary Policy Editor](screenshots/dictionary-editor.png)
-*Screenshot placeholder: Dictionary policy JSON editor*
 
 **Features**:
 - **Structure hint**: Label explains expected format (e.g., "JSON Array of Objects")
@@ -168,14 +161,12 @@ If you enter invalid JSON:
 3. You can fix and try again, or cancel
 
 ![JSON Validation Error](screenshots/json-validation-error.png)
-*Screenshot placeholder: JSON validation error dialog*
 
 ## Policy Documentation
 
 Each policy configuration dialog includes a link to vendor documentation.
 
 ![Documentation Link](screenshots/documentation-link.png)
-*Screenshot placeholder: Policy editor with documentation link*
 
 Click the documentation URL to open the vendor's policy reference in your browser:
 - **Chrome**: Opens Chrome Enterprise Policies documentation
@@ -189,11 +180,9 @@ Once a policy is in the Configured Policies table (right panel), you can edit it
 
 1. **Double-click** the policy in the Configured Policies table
 2. The configuration dialog reopens with the current value
-3. Modify the value
-4. Click **"Save"**
-
-![Edit Configured Policy](screenshots/edit-configured-policy.png)
-*Screenshot placeholder: Editing an existing configured policy*
+3. Trying to re-add the same key from the Available Policies table will also trigger the edit of the existing value
+4. Modify the value
+5. Click **"Save"**
 
 ## Removing Policies
 
@@ -204,7 +193,6 @@ To remove a policy from your configuration:
 3. A confirmation dialog appears showing the policy name
 
 ![Remove Confirmation](screenshots/remove-confirmation.png)
-*Screenshot placeholder: Remove policy confirmation dialog*
 
 4. Click **"Remove"** to confirm, or **"Cancel"** to keep it
 
@@ -220,9 +208,6 @@ Buttons are only enabled when actions are valid:
 | **Remove** | A policy is selected in Configured Policies table |
 | **Export** | At least one policy is configured |
 | **Import** | A browser is loaded |
-
-![Button States](screenshots/button-states.png)
-*Screenshot placeholder: Buttons in various states*
 
 ## Working with Multiple Policies
 
