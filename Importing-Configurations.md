@@ -28,9 +28,8 @@ Before importing, you must load the browser manifest:
 3. Wait for the manifest to load
 
 ![Browser Selection](screenshots/import-browser-selection.png)
-*Screenshot placeholder: Select browser before importing*
 
-**Important**: The browser must match the configuration file. For example:
+**Important**: The browser should ideally match the configuration file. But, since most keys across Chromium browsers are the same, you can generally re-use files, but be aware some keys may not do anything if they are for a specific browser. For example:
 - Import `com.google.Chrome.plist` → Load Chrome browser
 - Import `com.microsoft.edgemac.json` → Load Edge browser
 
@@ -41,14 +40,12 @@ The Import button remains **disabled** until a browser is loaded.
 Click the **"Import..."** button in the bottom-right area of the window.
 
 ![Import Button](screenshots/import-button.png)
-*Screenshot placeholder: Import button location*
 
 ### Step 3: Select Configuration File
 
 An open dialog appears. Navigate to your configuration file:
 
 ![Import File Picker](screenshots/import-file-picker.png)
-*Screenshot placeholder: File picker for import*
 
 - Supported types: `.plist` and `.json` files
 - Select the file and click **"Open"**
@@ -62,7 +59,6 @@ BrowserConfigEditor will:
 4. Populate the Configured Policies table
 
 ![Imported Policies](screenshots/imported-policies-table.png)
-*Screenshot placeholder: Configured policies after import*
 
 ### Step 5: Modify and Re-Export
 
@@ -84,16 +80,15 @@ During import, each policy is validated:
 
 ### Clearing Existing Configuration
 
-**Important**: Importing always clears the current configuration first.
+**Important**: Importing asks if you want to clear the current configuration first, or merge the import with existing keys.
 
-If you have unsaved changes:
+If you have keys configured:
 
-![Import Warning](screenshots/import-warning-unsaved.png)
-*Screenshot placeholder: Warning about clearing existing configuration*
-
+![Import Warning](screenshots/import-warning.png)
 Click:
-- **"Import"**: Discard current configuration and load the file
-- **"Cancel"**: Keep current configuration
+- **"Replace All"**: Remove current configuration and load the file
+- **"Merge"**: Keep all currently configured keys and load the file 
+- **"Cancel"**: Keep current configuration and do not import the file
 
 ### Policy Name Matching
 
