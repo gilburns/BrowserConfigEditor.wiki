@@ -71,7 +71,6 @@ When you add a policy, a configuration dialog appears. The type of input depends
 For true/false settings, you'll see a checkbox.
 
 ![Boolean Policy Editor](screenshots/boolean-editor.png)
-*Screenshot placeholder: Boolean policy configuration dialog*
 
 **Example**: `BookmarkBarEnabled`
 - ☑ Checked = true (show bookmarks bar)
