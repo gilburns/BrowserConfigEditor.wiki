@@ -50,7 +50,6 @@ Before deploying, you'll need:
    - Save the file (e.g., `com.google.Chrome.plist`)
 
 ![Export Plist](screenshots/mdm-export-plist-jamf.png)
-*Screenshot placeholder: Exporting plist for Jamf*
 
 2. **Log in to Jamf Pro**:
    - Navigate to **Computers** → **Configuration Profiles**
@@ -61,14 +60,12 @@ Before deploying, you'll need:
    - Optionally add description and category
 
 ![Jamf New Profile](screenshots/jamf-new-profile.png)
-*Screenshot placeholder: Creating new profile in Jamf*
 
 4. **Add Application & Custom Settings Payload**:
    - In the left sidebar, scroll to **Application & Custom Settings**
    - Click **Configure**
 
 ![Jamf Payload Selection](screenshots/jamf-payload-selection.png)
-*Screenshot placeholder: Selecting Application & Custom Settings*
 
 5. **Upload Your Plist**:
    - **Source**: Select **Custom Schema**
@@ -79,7 +76,6 @@ Before deploying, you'll need:
    - Click **Upload**
 
 ![Jamf Upload Plist](screenshots/jamf-upload-plist.png)
-*Screenshot placeholder: Uploading plist in Jamf*
 
 6. **Verify Upload**:
    - The plist contents should appear in the interface
@@ -91,7 +87,6 @@ Before deploying, you'll need:
    - Optionally configure exclusions
 
 ![Jamf Scope](screenshots/jamf-scope-configuration.png)
-*Screenshot placeholder: Scoping the profile*
 
 8. **Save and Deploy**:
    - Click **Save**
@@ -122,10 +117,9 @@ Before deploying, you'll need:
    - Save the file (e.g., `com.google.Chrome.xml`)
 
 ![Export Intune XML](screenshots/mdm-export-intune-xml.png)
-*Screenshot placeholder: Exporting Intune XML*
 
 2. **Sign in to Microsoft Endpoint Manager**:
-   - Navigate to https://endpoint.microsoft.com
+   - Navigate to https://intune.microsoft.com
    - Go to **Devices** → **macOS** → **Configuration profiles**
 
 3. **Create Profile**:
@@ -136,15 +130,12 @@ Before deploying, you'll need:
    - Click **Create**
 
 ![Intune Profile Type](screenshots/intune-create-profile-preference.png)
-*Screenshot placeholder: Selecting Preference file template*
-
 4. **Configure Basics**:
    - **Name**: Enter descriptive name (e.g., "Chrome Browser Policies - Standard")
    - **Description**: Optional description
    - Click **Next**
 
 ![Intune Basics](screenshots/intune-profile-basics.png)
-*Screenshot placeholder: Profile basics configuration*
 
 5. **Configuration Settings**:
    - **Preference domain name**: Enter browser's bundle identifier
@@ -154,8 +145,6 @@ Before deploying, you'll need:
    - Click **Upload**
 
 ![Intune Preference File](screenshots/intune-upload-preference-file.png)
-*Screenshot placeholder: Uploading preference file in Intune*
-
 6. **Verify Upload**:
    - Review the preference domain name matches the browser
    - Ensure file uploaded successfully
@@ -167,7 +156,6 @@ Before deploying, you'll need:
    - Click **Next**
 
 ![Intune Assignments](screenshots/intune-assignments.png)
-*Screenshot placeholder: Assigning to groups*
 
 8. **Review + Create**:
    - Review all settings
@@ -176,7 +164,7 @@ Before deploying, you'll need:
 
 ### Intune-Specific Notes
 
-- **Deployment Timing**: Policies apply at next Intune check-in (default: 8 hours)
+- **Deployment Timing**: Policies apply at next Intune check-in
 - **Force Sync**: On target Mac, open **Company Portal** → **Settings** → **Sync**
 - **Verification**: Check **System Settings** → **Privacy & Security** → **Profiles**
 - **User vs Device Groups**: Both work, but device groups recommended for consistency
@@ -423,21 +411,20 @@ Search your MDM vendor's documentation for:
 ### Verify Deployment on Target Mac
 
 1. **Check Profile Installed**:
-   - Open **System Settings** → **Privacy & Security** → **Profiles**
+   - Open **General** → **Device Management**
    - Look for your configuration profile name
    - Click to view details and confirm browser bundle ID
 
 ![macOS Profiles](screenshots/macos-system-profiles.png)
-*Screenshot placeholder: System Settings showing installed profiles*
 
 2. **Check Browser Policies Applied**:
    - **Chrome**: Navigate to `chrome://policy`
    - **Edge**: Navigate to `edge://policy`
+   - **Firefox**: Navigate to `about:firefox`
    - Look for "Status: OK" next to each policy
    - Verify policy values match your configuration
 
 ![Chrome Policy Page](screenshots/chrome-policy-page.png)
-*Screenshot placeholder: chrome://policy showing managed policies*
 
 3. **Check Managed Preferences File**:
 
