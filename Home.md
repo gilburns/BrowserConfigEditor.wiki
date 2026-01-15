@@ -25,16 +25,16 @@ BrowserConfigEditor is a macOS application that simplifies the creation and edit
 
 ## Supported Browsers
 
-- Google Chrome
-- Microsoft Edge
-- Apple Safari
-- Mozilla Firefox*
-- Brave Browser
-- Opera
-- Vivaldi
+- [Google Chrome](https://chromeenterprise.google/download)
+- [Microsoft Edge](https://www.microsoft.com/en-us/edge/download)
+- [Apple Safari](https://www.apple.com/safari/)
+- [Mozilla Firefox](https://www.firefox.com/en-US/landing/get/)*
+- [Brave Browser](https://brave.com/download/)
+- [Opera](https://www.opera.com/download)
+- [Vivaldi](https://vivaldi.com/download/)
 - And other Chromium-based browsers**
 
-\* Firefox manifest is provided by BrowserConfigEditor (not bundled with Firefox)
+\* Firefox manifest is provided by **BrowserConfigEditor** (not bundled with Firefox)
 \** Some Chromium browsers without manifests (Arc, Maxthon, ChatGPT Atlas) can use Chrome's manifest - see [Loading Browser Manifests](Loading-Browser-Manifests#browsers-without-bundled-manifests)
 
 ## Getting Started
