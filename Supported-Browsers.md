@@ -9,21 +9,21 @@ These browsers include policy manifests in their application bundles and work di
 ### Google Chrome
 - **Bundle ID**: `com.google.Chrome`
 - **Manifest**: ✅ Bundled with browser
-- **Policy Count**: 250-300+ (varies by version)
+- **Policy Count**: 250-440+ (varies by version)
 - **Documentation**: https://chromeenterprise.google/policies/
 - **Notes**: Gold standard for Chromium policy implementation
 
 ### Microsoft Edge
 - **Bundle ID**: `com.microsoft.edgemac`
 - **Manifest**: ✅ Bundled with browser
-- **Policy Count**: 250-300+ (varies by version)
+- **Policy Count**: 250-460+ (varies by version)
 - **Documentation**: https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies
 - **Notes**: Based on Chromium, shares most Chrome policies plus Microsoft-specific additions
 
 ### Apple Safari
 - **Bundle ID**: `com.apple.Safari`
 - **Manifest**: ✅ Bundled with browser (in binary plist format)
-- **Policy Count**: 50-100 (varies by macOS version)
+- **Policy Count**: 20-35 (varies by macOS version)
 - **Documentation**: Apple Profile Manager documentation
 - **Notes**:
   - Manifest uses binary plist for localizations
@@ -33,7 +33,7 @@ These browsers include policy manifests in their application bundles and work di
 ### Brave Browser
 - **Bundle ID**: `com.brave.Browser`
 - **Manifest**: ✅ Bundled with browser
-- **Policy Count**: 250-300+ (Chromium-based)
+- **Policy Count**: 250-440+ (Chromium-based)
 - **Documentation**: https://support.brave.app/hc/en-us/articles/360039248271-Group-Policy
 - **Notes**:
   - Includes standard Chromium policies
@@ -43,14 +43,14 @@ These browsers include policy manifests in their application bundles and work di
 ### Opera
 - **Bundle ID**: `com.operasoftware.Opera`
 - **Manifest**: ✅ Bundled with browser
-- **Policy Count**: 250-300+ (Chromium-based)
+- **Policy Count**: 250-440+ (Chromium-based)
 - **Documentation**: Chromium policies generally apply
 - **Notes**: Based on Chromium, supports most Chrome policies
 
 ### Vivaldi
 - **Bundle ID**: `com.vivaldi.Vivaldi`
 - **Manifest**: ✅ Bundled with browser
-- **Policy Count**: 250-300+ (Chromium-based)
+- **Policy Count**: 250-440+ (Chromium-based)
 - **Documentation**: Chromium policies generally apply
 - **Notes**: Based on Chromium, supports most Chrome policies
 

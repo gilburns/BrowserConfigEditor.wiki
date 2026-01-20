@@ -204,10 +204,11 @@ The domain (bundle identifier) is displayed next to the browser name in the tool
 - Safari: `com.apple.Safari.plist`
 
 ### Policy Count
-The total number of available policies is shown when you clear the search field. Typical counts:
-- Chrome/Edge: 250-300+ policies
-- Safari: 50-100 policies
-- Firefox: 100-150 policies
+The total number of available policies is shown when you clear the search field. Typical counts  (As of Jan 19, 2026):
+- Chrome: 441 policies
+- Edge: 464 policies
+- Safari: 32 policies
+- Firefox: 114 policies
 
 ## Best Practices
 

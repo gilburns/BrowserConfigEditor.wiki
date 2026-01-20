@@ -16,14 +16,6 @@ Browser policies can be one of several data types. Understanding these types hel
 | **Array** | Lists of values | Multiple URLs, extension IDs |
 | **Dictionary** | Structured data | Complex configurations with multiple fields |
 
-## Less Common Types
-
-| Type | Description | Example Use Case |
-|------|-------------|------------------|
-| **Data** | Binary data | Certificates, encoded data |
-| **Date** | Timestamps | Expiration dates, scheduled actions |
-| **Real** | Floating-point numbers | Percentages, ratios |
-
 ---
 
 ## Boolean Policies

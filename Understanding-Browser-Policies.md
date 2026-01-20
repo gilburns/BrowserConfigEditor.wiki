@@ -121,10 +121,6 @@ Complex structured data with key-value pairs
 - **Example**: `ManagedBookmarks` (structured bookmark definitions)
 - **Values**: JSON objects with specific schemas
 
-### Other Types
-- **Data**: Binary data (rare)
-- **Date**: Timestamps (rare)
-- **Real**: Floating-point numbers (rare)
 
 ## Policy Targets
 
