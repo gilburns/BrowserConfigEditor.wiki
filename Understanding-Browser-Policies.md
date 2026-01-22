@@ -37,7 +37,7 @@ Browser policies can be deployed to different locations depending on the deploym
 
 Where `{domain}` is the browser's bundle identifier:
 - Chrome: `com.google.Chrome.plist`
-- Edge: `com.microsoft.edgemac.plist`
+- Edge: `com.microsoft.Edge.plist`
 - Safari: `com.apple.Safari.plist`
 - Firefox: `org.mozilla.firefox.plist`
 

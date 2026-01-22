@@ -416,7 +416,7 @@ sudo ./deploy-chrome-policies.sh
 **Solution**: Edit script and change `PLIST_PATH` variable:
 ```bash
 # Change from Chrome to Edge
-PLIST_PATH="/Library/Preferences/com.microsoft.edgemac.plist"
+PLIST_PATH="/Library/Preferences/com.microsoft.Edge.plist"
 ```
 
 ---

@@ -33,7 +33,7 @@ Before deploying, you'll need:
 - **Exported configuration file** from BrowserConfigEditor
 - **Browser bundle identifier** (domain):
   - Chrome: `com.google.Chrome`
-  - Edge: `com.microsoft.edgemac`
+  - Edge: `com.microsoft.Edge`
   - Safari: `com.apple.Safari`
   - Firefox: `org.mozilla.firefox`
   - See [Supported Browsers](Supported-Browsers) for complete list

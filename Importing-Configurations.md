@@ -31,7 +31,7 @@ Before importing, you must load the browser manifest:
 
 **Important**: The browser should ideally match the configuration file. But, since most keys across Chromium browsers are the same, you can generally re-use files, but be aware some keys may not do anything if they are for a specific browser. For example:
 - Import `com.google.Chrome.plist` → Load Chrome browser
-- Import `com.microsoft.edgemac.json` → Load Edge browser
+- Import `com.microsoft.Edge.json` → Load Edge browser
 
 The Import button remains **disabled** until a browser is loaded.
 

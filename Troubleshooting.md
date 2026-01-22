@@ -313,7 +313,7 @@ This guide covers common issues you may encounter when using BrowserConfigEditor
 
 6. **Check Domain Match**: Ensure plist filename matches browser bundle ID:
    - Chrome: `com.google.Chrome.plist`
-   - Edge: `com.microsoft.edgemac.plist`
+   - Edge: `com.microsoft.Edge.plist`
 
 ### MDM Not Applying Policies
 

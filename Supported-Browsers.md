@@ -14,7 +14,7 @@ These browsers include policy manifests in their application bundles and work di
 - **Notes**: Gold standard for Chromium policy implementation
 
 ### Microsoft Edge
-- **Bundle ID**: `com.microsoft.edgemac`
+- **Bundle ID**: `com.microsoft.Edge`
 - **Manifest**: ✅ Bundled with browser
 - **Policy Count**: 250-460+ (varies by version)
 - **Documentation**: https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies
