@@ -200,7 +200,7 @@ Hover over the browser icon in the toolbar to see a tooltip showing the full pat
 ### Domain
 The domain (bundle identifier) is displayed next to the browser name in the toolbar. This is important because it determines the filename for exported policies:
 - Chrome: `com.google.Chrome.plist`
-- Edge: `com.microsoft.edgemac.plist`
+- Edge: `com.microsoft.Edge.plist`
 - Safari: `com.apple.Safari.plist`
 
 ### Policy Count
