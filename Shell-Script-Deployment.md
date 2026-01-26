@@ -96,12 +96,12 @@ echo "Configuration contains 5 policy setting(s)"
 
 ### Script Features
 
-✅ **Automatic permissions**: Script is created with execute bit set
-✅ **Root check**: Refuses to run without sudo
-✅ **Embedded plist**: Complete configuration in one file
-✅ **Proper ownership**: Sets root:wheel ownership
-✅ **Feedback**: Reports success and policy count
-✅ **Self-documenting**: Includes domain, date, and usage instructions
+✅ **Automatic permissions**: Script is created with execute bit set  
+✅ **Root check**: Refuses to run without sudo  
+✅ **Embedded plist**: Complete configuration in one file  
+✅ **Proper ownership**: Sets root:wheel ownership  
+✅ **Feedback**: Reports success and policy count  
+✅ **Self-documenting**: Includes domain, date, and usage instructions  
 
 ---
 
