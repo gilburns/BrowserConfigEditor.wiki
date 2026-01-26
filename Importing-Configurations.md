@@ -74,9 +74,9 @@ After importing:
 
 During import, each policy is validated:
 
-✅ **Valid Policies**: Imported and added to Configured Policies table
-⚠️ **Unknown Policies**: Policies not in the manifest are **skipped** (see warnings)
-❌ **Invalid Values**: Type mismatches may cause import errors
+✅ **Valid Policies**: Imported and added to Configured Policies table  
+⚠️ **Unknown Policies**: Policies not in the manifest are **skipped** (see warnings)  
+❌ **Invalid Values**: Type mismatches may cause import errors  
 
 ### Clearing Existing Configuration
 
