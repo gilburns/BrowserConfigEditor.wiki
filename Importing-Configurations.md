@@ -116,8 +116,8 @@ Plist files are imported using Apple's PropertyListSerialization:
 </plist>
 ```
 
-✅ Automatically detects XML or binary plist format
-✅ Validates plist structure before importing
+✅ Automatically detects XML or binary plist format  
+✅ Validates plist structure before importing  
 
 ### JSON (.json)
 
@@ -130,8 +130,8 @@ JSON files are parsed using JSONSerialization:
 }
 ```
 
-✅ Must be valid JSON syntax
-✅ Pretty-printed or minified both work
+✅ Must be valid JSON syntax  
+✅ Pretty-printed or minified both work  
 
 ## Troubleshooting Imports
 
