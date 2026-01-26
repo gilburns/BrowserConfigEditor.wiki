@@ -285,11 +285,11 @@ Upload the script to your MDM and deploy as a policy script or run command.
 
 ### Script Features
 
-✅ **Root Check**: Refuses to run without sudo
-✅ **Automatic Permissions**: Sets correct file permissions (644, root:wheel)
-✅ **Error Handling**: Validates successful write
-✅ **Documentation**: Includes domain, date, and usage instructions
-✅ **Executable**: Pre-configured with execute permissions
+✅ **Root Check**: Refuses to run without sudo  
+✅ **Automatic Permissions**: Sets correct file permissions (644, root:wheel)  
+✅ **Error Handling**: Validates successful write  
+✅ **Documentation**: Includes domain, date, and usage instructions  
+✅ **Executable**: Pre-configured with execute permissions  
 
 ### When to Use Scripts vs. MDM
 
