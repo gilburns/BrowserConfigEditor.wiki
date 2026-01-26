@@ -15,19 +15,19 @@ The shell script export creates an executable file that:
 
 ### Good Use Cases
 
-✅ **Testing**: Quick deployment for testing policies before MDM rollout
-✅ **Imaging**: Include in Mac imaging workflows
-✅ **No MDM**: Environments without MDM solutions
-✅ **Remote deployment**: SSH-based deployment to individual Macs
-✅ **Temporary policies**: Short-term configurations
-✅ **Lab/classroom**: Quick setup for multiple machines
+✅ **Testing**: Quick deployment for testing policies before MDM rollout  
+✅ **Imaging**: Include in Mac imaging workflows  
+✅ **No MDM**: Environments without MDM solutions  
+✅ **Remote deployment**: SSH-based deployment to individual Macs  
+✅ **Temporary policies**: Short-term configurations  
+✅ **Lab/classroom**: Quick setup for multiple machines  
 
 ### When Not to Use Shell Scripts
 
-❌ **Ongoing management**: Use MDM for policies that may change
-❌ **Large deployments**: MDM provides better scalability and reporting
-❌ **Compliance requirements**: MDM offers audit trails and enforcement
-❌ **Remote management**: MDM provides centralized control
+❌ **Ongoing management**: Use MDM for policies that may change  
+❌ **Large deployments**: MDM provides better scalability and reporting  
+❌ **Compliance requirements**: MDM offers audit trails and enforcement  
+❌ **Remote management**: MDM provides centralized control  
 
 For production deployments, see **[MDM Deployment Guide](MDM-Deployment)**.
 
